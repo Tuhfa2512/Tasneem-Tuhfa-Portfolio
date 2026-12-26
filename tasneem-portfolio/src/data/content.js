@@ -131,7 +131,7 @@ export const projects = [
   {
     title: "SkinBloom",
     subtitle: "AI-enhanced skincare platform",
-    image: "/projects/skinbloom.png",
+    image: "/skinbloom.png",
     points: [
       "Built a MERN application with an AI chatbot, skincare routine tracking, product comparisons, price tracking and dermatologist consultations.",
       "Implemented wishlists and shopping carts and deployed the application using Vercel and Render.",
