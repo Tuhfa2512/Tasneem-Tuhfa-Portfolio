@@ -123,15 +123,15 @@ export const research = [
 // 4. Projects
 // To add a project, copy one block, paste it into the list and edit it.
 //   image:      path to a screenshot in the public folder, for example
-//               "/projects/skinbloom.png". Leave as "" to show a placeholder.
+//               "/projects/skinbloom.png". A project with an image becomes a
+//               wide featured card. Leave as "" for a card with no image.
 //   limitation: optional. Leave as "" to hide the box.
 // ----------------------------------------------------------------------------
 export const projects = [
   {
     title: "SkinBloom",
     subtitle: "AI-enhanced skincare platform",
-    image: "",
-    imageHint: "public/projects/skinbloom.png",
+    image: "/projects/skinbloom.png",
     points: [
       "Built a MERN application with an AI chatbot, skincare routine tracking, product comparisons, price tracking and dermatologist consultations.",
       "Implemented wishlists and shopping carts and deployed the application using Vercel and Render.",
@@ -144,7 +144,6 @@ export const projects = [
     title: "Student Stress Factors",
     subtitle: "Statistical analysis in Python",
     image: "",
-    imageHint: "public/projects/stress-factors.png",
     points: [
       "Analysed 21 variables from 1,100 survey respondents using Spearman correlations, bootstrap confidence intervals, Mann-Whitney U tests and chi-square tests.",
       "Sleep quality and social support correlated with lower stress (Spearman ρ = −0.76 and −0.64, respectively).",
@@ -158,7 +157,6 @@ export const projects = [
     title: "Student Mental Health and Burnout Prediction",
     subtitle: "Machine learning classification",
     image: "",
-    imageHint: "public/projects/burnout-prediction.png",
     points: [
       "Compared 11 classifiers, including XGBoost, Random Forest and support vector machines, using feature scaling and class resampling.",
       "XGBoost was the most accurate model at 66.02%.",
@@ -173,7 +171,6 @@ export const projects = [
     title: "Tree Sterility Prediction",
     subtitle: "Machine learning analysis",
     image: "",
-    imageHint: "public/projects/tree-sterility.png",
     points: [
       "Prepared 2,783 records across 24 variables using imputation, categorical encoding, robust scaling and a stratified 80/20 train-test split.",
       "Compared five classifiers using accuracy, precision, recall and ROC-AUC, and explored clusters with PCA and K-Means.",
@@ -187,7 +184,6 @@ export const projects = [
     title: "VLSM Routing",
     subtitle: "Network design in Cisco Packet Tracer",
     image: "",
-    imageHint: "public/projects/vlsm-routing.png",
     points: [
       "Designed a six-network topology in Cisco Packet Tracer with VLSM, DHCP, DNS, static routing and RIPv2.",
       "Verified connectivity with Cisco IOS commands.",
